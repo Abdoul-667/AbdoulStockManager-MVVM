@@ -1,0 +1,78 @@
+﻿<UserControl x:Class="Abdoul_Ibrahima_Josue_UA2.View.MainView"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    Height="450" Width="800">
+
+    <!-- Ressources locales : couleurs + style des boutons -->
+    <UserControl.Resources>
+        <SolidColorBrush x:Key="FondBeigeBrush" Color="#F7EBD4"/>
+        <SolidColorBrush x:Key="MarronFonceBrush" Color="#5C3A21"/>
+        <SolidColorBrush x:Key="MarronClairBrush" Color="#A67C52"/>
+        <SolidColorBrush x:Key="BlancCasseBrush" Color="#FBF8F3"/>
+
+        <Style x:Key="MenuButtonStyle" TargetType="Button">
+            <Setter Property="Background" Value="{StaticResource MarronClairBrush}"/>
+            <Setter Property="Foreground" Value="White"/>
+            <Setter Property="FontWeight" Value="Bold"/>
+            <Setter Property="Margin" Value="5"/>
+            <Setter Property="Padding" Value="6,4"/>
+            <Setter Property="BorderThickness" Value="0"/>
+            <Setter Property="Cursor" Value="Hand"/>
+            <Setter Property="Template">
+                <Setter.Value>
+                    <ControlTemplate TargetType="Button">
+                        <Border Background="{TemplateBinding Background}"
+                                CornerRadius="8">
+                            <ContentPresenter HorizontalAlignment="Center"
+                                              VerticalAlignment="Center"/>
+                        </Border>
+                    </ControlTemplate>
+                </Setter.Value>
+            </Setter>
+            <Style.Triggers>
+                <Trigger Property="IsMouseOver" Value="True">
+                    <Setter Property="Background" Value="{StaticResource MarronFonceBrush}"/>
+                </Trigger>
+            </Style.Triggers>
+        </Style>
+    </UserControl.Resources>
+
+    <!-- Layout principal -->
+    <DockPanel Background="{StaticResource FondBeigeBrush}" Margin="0,-54,0,0">
+        <!-- Menu à gauche -->
+        <StackPanel DockPanel.Dock="Left"
+                    Width="190"
+                    Background="{StaticResource MarronFonceBrush}">
+            <TextBlock Text="Abdoul StockManager"
+                       FontWeight="Bold"
+                       FontSize="16"
+                       Margin="10"
+                       Foreground="White"/>
+
+            <Button Content="Tous les produits"
+                    Style="{StaticResource MenuButtonStyle}"
+                    Click="Tous_Click"/>
+            <Button Content="Ajouter un produit"
+                    Style="{StaticResource MenuButtonStyle}"
+                    Click="Ajouter_Click"/>
+            <Button Content="Modifier un produit"
+                    Style="{StaticResource MenuButtonStyle}"
+                    Click="Modifier_Click"/>
+            <Button Content="Supprimer un produit"
+                    Style="{StaticResource MenuButtonStyle}"
+                    Click="Supprimer_Click"/>
+            <Button Content="Rechercher un produit"
+                    Style="{StaticResource MenuButtonStyle}"
+                    Click="Rechercher_Click"/>
+        </StackPanel>
+
+        <!-- Zone de contenu -->
+        <Border Margin="10" Padding="10"
+                BorderBrush="{StaticResource MarronClairBrush}"
+                BorderThickness="1"
+                Background="{StaticResource BlancCasseBrush}"
+                CornerRadius="10">
+            <ContentControl x:Name="ContentArea"/>
+        </Border>
+    </DockPanel>
+</UserControl>

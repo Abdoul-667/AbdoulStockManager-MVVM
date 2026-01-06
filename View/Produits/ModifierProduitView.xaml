@@ -1,0 +1,65 @@
+﻿<UserControl x:Class="Abdoul_Ibrahima_Josue_UA2.View.Produits.ModifierProduitView"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    Height="400" Width="650">
+    <Grid Margin="10">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="2*"/>
+            <RowDefinition Height="Auto"/>
+        </Grid.RowDefinitions>
+
+        <!-- Liste des produits -->
+        <StackPanel Grid.Row="0">
+            <TextBlock Text="Modifier un produit"
+                       FontSize="18"
+                       FontWeight="Bold"
+                       Margin="0,0,0,8"/>
+
+            <DataGrid x:Name="ProduitsGrid"
+                      AutoGenerateColumns="False"
+                      IsReadOnly="True"
+                      Height="220"
+                      SelectionChanged="ProduitsGrid_SelectionChanged">
+                <DataGrid.Columns>
+                    <DataGridTextColumn Header="ID" Binding="{Binding Id}" Width="60"/>
+                    <DataGridTextColumn Header="Nom" Binding="{Binding Nom}" Width="*"/>
+                    <DataGridTextColumn Header="Description" Binding="{Binding Description}" Width="2*"/>
+                    <DataGridTextColumn Header="Prix" Binding="{Binding Prix}" Width="100"/>
+                </DataGrid.Columns>
+            </DataGrid>
+        </StackPanel>
+
+        <!-- Formulaire d'édition -->
+        <StackPanel Grid.Row="1" Margin="0,10,0,0">
+            <TextBlock Text="Produit sélectionné :" FontWeight="Bold"/>
+
+            <StackPanel Orientation="Horizontal" Margin="0,4,0,4">
+                <TextBlock Text="Nom :" Width="80" VerticalAlignment="Center"/>
+                <TextBox x:Name="NomBox" Width="250"/>
+            </StackPanel>
+
+            <StackPanel Orientation="Horizontal" Margin="0,4,0,4">
+                <TextBlock Text="Description :" Width="80" VerticalAlignment="Top"/>
+                <TextBox x:Name="DescBox"
+                         Width="350"
+                         Height="60"
+                         TextWrapping="Wrap"
+                         AcceptsReturn="True"/>
+            </StackPanel>
+
+            <StackPanel Orientation="Horizontal" Margin="0,4,0,4">
+                <TextBlock Text="Prix :" Width="80" VerticalAlignment="Center"/>
+                <TextBox x:Name="PrixBox" Width="120"/>
+            </StackPanel>
+
+            <StackPanel Orientation="Horizontal" Margin="0,8,0,0">
+                <Button Content="Enregistrer les modifications"
+                        Width="200"
+                        Click="Enregistrer_Click"/>
+                <TextBlock x:Name="Msg"
+                           Margin="12,6,0,0"
+                           VerticalAlignment="Center"/>
+            </StackPanel>
+        </StackPanel>
+    </Grid>
+</UserControl>

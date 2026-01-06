@@ -1,0 +1,41 @@
+﻿<UserControl x:Class="Abdoul_Ibrahima_Josue_UA2.View.Produits.AjouterProduitView"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    Height="350" Width="500">
+    <Grid Margin="10">
+        <StackPanel Width="420">
+            <TextBlock Text="Ajouter un produit"
+                       FontSize="18"
+                       FontWeight="Bold"
+                       Margin="0,0,0,10"/>
+
+            <!-- Ces noms DOIVENT correspondre au code C# -->
+            <TextBlock Text="Nom :" />
+            <TextBox x:Name="NomBox"
+                     Height="30"
+                     Margin="0,5,0,5" />
+
+            <TextBlock Text="Description :" />
+            <TextBox x:Name="DescBox"
+                     Height="70"
+                     Margin="0,5,0,5"
+                     AcceptsReturn="True"
+                     TextWrapping="Wrap" />
+
+            <TextBlock Text="Prix :" />
+            <TextBox x:Name="PrixBox"
+                     Height="30"
+                     Margin="0,5,0,5" />
+
+            <StackPanel Orientation="Horizontal" Margin="0,10,0,0">
+                <!-- Le Click DOIT s’appeler Enregistrer_Click -->
+                <Button Content="Enregistrer"
+                        Width="120"
+                        Click="Enregistrer_Click"/>
+                <TextBlock x:Name="Msg"
+                           Margin="12,6,0,0"
+                           VerticalAlignment="Center"/>
+            </StackPanel>
+        </StackPanel>
+    </Grid>
+</UserControl>

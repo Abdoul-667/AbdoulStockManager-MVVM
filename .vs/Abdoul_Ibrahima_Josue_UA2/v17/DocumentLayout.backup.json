@@ -1,0 +1,494 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Abdoul Wahab\\OneDrive\\Documents\\-Projets\\Csharp\\AbdoulStockManager \u002B DB\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{4E1173B4-9D93-40DD-8E60-9609A3FCAE7C}|Abdoul_Ibrahima_Josue_UA2.csproj|c:\\users\\abdoul wahab\\onedrive\\documents\\-projets\\csharp\\abdoulstockmanager \u002B db\\registerwindows.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4E1173B4-9D93-40DD-8E60-9609A3FCAE7C}|Abdoul_Ibrahima_Josue_UA2.csproj|solutionrelative:registerwindows.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4E1173B4-9D93-40DD-8E60-9609A3FCAE7C}|Abdoul_Ibrahima_Josue_UA2.csproj|c:\\users\\abdoul wahab\\onedrive\\documents\\-projets\\csharp\\abdoulstockmanager \u002B db\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4E1173B4-9D93-40DD-8E60-9609A3FCAE7C}|Abdoul_Ibrahima_Josue_UA2.csproj|solutionrelative:mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4E1173B4-9D93-40DD-8E60-9609A3FCAE7C}|Abdoul_Ibrahima_Josue_UA2.csproj|c:\\users\\abdoul wahab\\onedrive\\documents\\-projets\\csharp\\abdoulstockmanager \u002B db\\viewmodel\\loginviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4E1173B4-9D93-40DD-8E60-9609A3FCAE7C}|Abdoul_Ibrahima_Josue_UA2.csproj|solutionrelative:viewmodel\\loginviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4E1173B4-9D93-40DD-8E60-9609A3FCAE7C}|Abdoul_Ibrahima_Josue_UA2.csproj|c:\\users\\abdoul wahab\\onedrive\\documents\\-projets\\csharp\\abdoulstockmanager \u002B db\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4E1173B4-9D93-40DD-8E60-9609A3FCAE7C}|Abdoul_Ibrahima_Josue_UA2.csproj|solutionrelative:data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4E1173B4-9D93-40DD-8E60-9609A3FCAE7C}|Abdoul_Ibrahima_Josue_UA2.csproj|c:\\users\\abdoul wahab\\onedrive\\documents\\-projets\\csharp\\abdoulstockmanager \u002B db\\view\\registerview.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4E1173B4-9D93-40DD-8E60-9609A3FCAE7C}|Abdoul_Ibrahima_Josue_UA2.csproj|solutionrelative:view\\registerview.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4E1173B4-9D93-40DD-8E60-9609A3FCAE7C}|Abdoul_Ibrahima_Josue_UA2.csproj|c:\\users\\abdoul wahab\\onedrive\\documents\\-projets\\csharp\\abdoulstockmanager \u002B db\\view\\registerview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{4E1173B4-9D93-40DD-8E60-9609A3FCAE7C}|Abdoul_Ibrahima_Josue_UA2.csproj|solutionrelative:view\\registerview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4E1173B4-9D93-40DD-8E60-9609A3FCAE7C}|Abdoul_Ibrahima_Josue_UA2.csproj|c:\\users\\abdoul wahab\\onedrive\\documents\\-projets\\csharp\\abdoulstockmanager \u002B db\\view\\loginview.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4E1173B4-9D93-40DD-8E60-9609A3FCAE7C}|Abdoul_Ibrahima_Josue_UA2.csproj|solutionrelative:view\\loginview.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4E1173B4-9D93-40DD-8E60-9609A3FCAE7C}|Abdoul_Ibrahima_Josue_UA2.csproj|c:\\users\\abdoul wahab\\onedrive\\documents\\-projets\\csharp\\abdoulstockmanager \u002B db\\view\\loginview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{4E1173B4-9D93-40DD-8E60-9609A3FCAE7C}|Abdoul_Ibrahima_Josue_UA2.csproj|solutionrelative:view\\loginview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4E1173B4-9D93-40DD-8E60-9609A3FCAE7C}|Abdoul_Ibrahima_Josue_UA2.csproj|c:\\users\\abdoul wahab\\onedrive\\documents\\-projets\\csharp\\abdoulstockmanager \u002B db\\model\\utilisateur.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4E1173B4-9D93-40DD-8E60-9609A3FCAE7C}|Abdoul_Ibrahima_Josue_UA2.csproj|solutionrelative:model\\utilisateur.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4E1173B4-9D93-40DD-8E60-9609A3FCAE7C}|Abdoul_Ibrahima_Josue_UA2.csproj|c:\\users\\abdoul wahab\\onedrive\\documents\\-projets\\csharp\\abdoulstockmanager \u002B db\\registerwindows.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{4E1173B4-9D93-40DD-8E60-9609A3FCAE7C}|Abdoul_Ibrahima_Josue_UA2.csproj|solutionrelative:registerwindows.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4E1173B4-9D93-40DD-8E60-9609A3FCAE7C}|Abdoul_Ibrahima_Josue_UA2.csproj|c:\\users\\abdoul wahab\\onedrive\\documents\\-projets\\csharp\\abdoulstockmanager \u002B db\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{4E1173B4-9D93-40DD-8E60-9609A3FCAE7C}|Abdoul_Ibrahima_Josue_UA2.csproj|solutionrelative:mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4E1173B4-9D93-40DD-8E60-9609A3FCAE7C}|Abdoul_Ibrahima_Josue_UA2.csproj|c:\\users\\abdoul wahab\\onedrive\\documents\\-projets\\csharp\\abdoulstockmanager \u002B db\\model\\produit.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4E1173B4-9D93-40DD-8E60-9609A3FCAE7C}|Abdoul_Ibrahima_Josue_UA2.csproj|solutionrelative:model\\produit.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4E1173B4-9D93-40DD-8E60-9609A3FCAE7C}|Abdoul_Ibrahima_Josue_UA2.csproj|c:\\users\\abdoul wahab\\onedrive\\documents\\-projets\\csharp\\abdoulstockmanager \u002B db\\assemblyinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4E1173B4-9D93-40DD-8E60-9609A3FCAE7C}|Abdoul_Ibrahima_Josue_UA2.csproj|solutionrelative:assemblyinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4E1173B4-9D93-40DD-8E60-9609A3FCAE7C}|Abdoul_Ibrahima_Josue_UA2.csproj|c:\\users\\abdoul wahab\\onedrive\\documents\\-projets\\csharp\\abdoulstockmanager \u002B db\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{4E1173B4-9D93-40DD-8E60-9609A3FCAE7C}|Abdoul_Ibrahima_Josue_UA2.csproj|solutionrelative:app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4E1173B4-9D93-40DD-8E60-9609A3FCAE7C}|Abdoul_Ibrahima_Josue_UA2.csproj|c:\\users\\abdoul wahab\\onedrive\\documents\\-projets\\csharp\\abdoulstockmanager \u002B db\\view\\mainview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{4E1173B4-9D93-40DD-8E60-9609A3FCAE7C}|Abdoul_Ibrahima_Josue_UA2.csproj|solutionrelative:view\\mainview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4E1173B4-9D93-40DD-8E60-9609A3FCAE7C}|Abdoul_Ibrahima_Josue_UA2.csproj|c:\\users\\abdoul wahab\\onedrive\\documents\\-projets\\csharp\\abdoulstockmanager \u002B db\\view\\mainview.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4E1173B4-9D93-40DD-8E60-9609A3FCAE7C}|Abdoul_Ibrahima_Josue_UA2.csproj|solutionrelative:view\\mainview.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4E1173B4-9D93-40DD-8E60-9609A3FCAE7C}|Abdoul_Ibrahima_Josue_UA2.csproj|c:\\users\\abdoul wahab\\onedrive\\documents\\-projets\\csharp\\abdoulstockmanager \u002B db\\view\\produits\\ajouterproduitview.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4E1173B4-9D93-40DD-8E60-9609A3FCAE7C}|Abdoul_Ibrahima_Josue_UA2.csproj|solutionrelative:view\\produits\\ajouterproduitview.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4E1173B4-9D93-40DD-8E60-9609A3FCAE7C}|Abdoul_Ibrahima_Josue_UA2.csproj|c:\\users\\abdoul wahab\\onedrive\\documents\\-projets\\csharp\\abdoulstockmanager \u002B db\\view\\produits\\ajouterproduitview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{4E1173B4-9D93-40DD-8E60-9609A3FCAE7C}|Abdoul_Ibrahima_Josue_UA2.csproj|solutionrelative:view\\produits\\ajouterproduitview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4E1173B4-9D93-40DD-8E60-9609A3FCAE7C}|Abdoul_Ibrahima_Josue_UA2.csproj|c:\\users\\abdoul wahab\\onedrive\\documents\\-projets\\csharp\\abdoulstockmanager \u002B db\\view\\produits\\modifierproduitview.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4E1173B4-9D93-40DD-8E60-9609A3FCAE7C}|Abdoul_Ibrahima_Josue_UA2.csproj|solutionrelative:view\\produits\\modifierproduitview.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4E1173B4-9D93-40DD-8E60-9609A3FCAE7C}|Abdoul_Ibrahima_Josue_UA2.csproj|c:\\users\\abdoul wahab\\onedrive\\documents\\-projets\\csharp\\abdoulstockmanager \u002B db\\view\\produits\\supprimerproduitview.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4E1173B4-9D93-40DD-8E60-9609A3FCAE7C}|Abdoul_Ibrahima_Josue_UA2.csproj|solutionrelative:view\\produits\\supprimerproduitview.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4E1173B4-9D93-40DD-8E60-9609A3FCAE7C}|Abdoul_Ibrahima_Josue_UA2.csproj|c:\\users\\abdoul wahab\\onedrive\\documents\\-projets\\csharp\\abdoulstockmanager \u002B db\\view\\produits\\supprimerproduitview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{4E1173B4-9D93-40DD-8E60-9609A3FCAE7C}|Abdoul_Ibrahima_Josue_UA2.csproj|solutionrelative:view\\produits\\supprimerproduitview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4E1173B4-9D93-40DD-8E60-9609A3FCAE7C}|Abdoul_Ibrahima_Josue_UA2.csproj|c:\\users\\abdoul wahab\\onedrive\\documents\\-projets\\csharp\\abdoulstockmanager \u002B db\\view\\produits\\rechercherproduitview.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4E1173B4-9D93-40DD-8E60-9609A3FCAE7C}|Abdoul_Ibrahima_Josue_UA2.csproj|solutionrelative:view\\produits\\rechercherproduitview.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4E1173B4-9D93-40DD-8E60-9609A3FCAE7C}|Abdoul_Ibrahima_Josue_UA2.csproj|c:\\users\\abdoul wahab\\onedrive\\documents\\-projets\\csharp\\abdoulstockmanager \u002B db\\view\\produits\\rechercherproduitview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{4E1173B4-9D93-40DD-8E60-9609A3FCAE7C}|Abdoul_Ibrahima_Josue_UA2.csproj|solutionrelative:view\\produits\\rechercherproduitview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4E1173B4-9D93-40DD-8E60-9609A3FCAE7C}|Abdoul_Ibrahima_Josue_UA2.csproj|c:\\users\\abdoul wahab\\onedrive\\documents\\-projets\\csharp\\abdoulstockmanager \u002B db\\view\\produits\\modifierproduitview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{4E1173B4-9D93-40DD-8E60-9609A3FCAE7C}|Abdoul_Ibrahima_Josue_UA2.csproj|solutionrelative:view\\produits\\modifierproduitview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4E1173B4-9D93-40DD-8E60-9609A3FCAE7C}|Abdoul_Ibrahima_Josue_UA2.csproj|c:\\users\\abdoul wahab\\onedrive\\documents\\-projets\\csharp\\abdoulstockmanager \u002B db\\view\\produits\\listeproduitsview.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4E1173B4-9D93-40DD-8E60-9609A3FCAE7C}|Abdoul_Ibrahima_Josue_UA2.csproj|solutionrelative:view\\produits\\listeproduitsview.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4E1173B4-9D93-40DD-8E60-9609A3FCAE7C}|Abdoul_Ibrahima_Josue_UA2.csproj|c:\\users\\abdoul wahab\\onedrive\\documents\\-projets\\csharp\\abdoulstockmanager \u002B db\\view\\produits\\listeproduitsview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{4E1173B4-9D93-40DD-8E60-9609A3FCAE7C}|Abdoul_Ibrahima_Josue_UA2.csproj|solutionrelative:view\\produits\\listeproduitsview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4E1173B4-9D93-40DD-8E60-9609A3FCAE7C}|Abdoul_Ibrahima_Josue_UA2.csproj|c:\\users\\abdoul wahab\\onedrive\\documents\\-projets\\csharp\\abdoulstockmanager \u002B db\\abdoul_ibrahima_josue_ua2.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{4E1173B4-9D93-40DD-8E60-9609A3FCAE7C}|Abdoul_Ibrahima_Josue_UA2.csproj|solutionrelative:abdoul_ibrahima_josue_ua2.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4E1173B4-9D93-40DD-8E60-9609A3FCAE7C}|Abdoul_Ibrahima_Josue_UA2.csproj|c:\\users\\abdoul wahab\\onedrive\\documents\\-projets\\csharp\\abdoulstockmanager \u002B db\\migrations\\20251110221705_intitialmigration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4E1173B4-9D93-40DD-8E60-9609A3FCAE7C}|Abdoul_Ibrahima_Josue_UA2.csproj|solutionrelative:migrations\\20251110221705_intitialmigration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4E1173B4-9D93-40DD-8E60-9609A3FCAE7C}|Abdoul_Ibrahima_Josue_UA2.csproj|c:\\users\\abdoul wahab\\onedrive\\documents\\-projets\\csharp\\abdoulstockmanager \u002B db\\migrations\\20251111033731_ajoutnomcomplet.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4E1173B4-9D93-40DD-8E60-9609A3FCAE7C}|Abdoul_Ibrahima_Josue_UA2.csproj|solutionrelative:migrations\\20251111033731_ajoutnomcomplet.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4E1173B4-9D93-40DD-8E60-9609A3FCAE7C}|Abdoul_Ibrahima_Josue_UA2.csproj|c:\\users\\abdoul wahab\\onedrive\\documents\\-projets\\csharp\\abdoulstockmanager \u002B db\\migrations\\20251111033304_ajoutmail.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4E1173B4-9D93-40DD-8E60-9609A3FCAE7C}|Abdoul_Ibrahima_Josue_UA2.csproj|solutionrelative:migrations\\20251111033304_ajoutmail.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "RegisterView.xaml",
+              "DocumentMoniker": "C:\\Users\\Abdoul Wahab\\OneDrive\\Documents\\-Projets\\Csharp\\AbdoulStockManager \u002B DB\\View\\RegisterView.xaml",
+              "RelativeDocumentMoniker": "View\\RegisterView.xaml",
+              "ToolTip": "C:\\Users\\Abdoul Wahab\\OneDrive\\Documents\\-Projets\\Csharp\\AbdoulStockManager \u002B DB\\View\\RegisterView.xaml",
+              "RelativeToolTip": "View\\RegisterView.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-11-11T02:03:31.238Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "LoginViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\Abdoul Wahab\\OneDrive\\Documents\\-Projets\\Csharp\\AbdoulStockManager \u002B DB\\ViewModel\\LoginViewModel.cs",
+              "RelativeDocumentMoniker": "ViewModel\\LoginViewModel.cs",
+              "ToolTip": "C:\\Users\\Abdoul Wahab\\OneDrive\\Documents\\-Projets\\Csharp\\AbdoulStockManager \u002B DB\\ViewModel\\LoginViewModel.cs",
+              "RelativeToolTip": "ViewModel\\LoginViewModel.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAAwAoAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-10T20:29:39.452Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "RegisterWindows.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\Abdoul Wahab\\OneDrive\\Documents\\-Projets\\Csharp\\AbdoulStockManager \u002B DB\\RegisterWindows.xaml.cs",
+              "RelativeDocumentMoniker": "RegisterWindows.xaml.cs",
+              "ToolTip": "C:\\Users\\Abdoul Wahab\\OneDrive\\Documents\\-Projets\\Csharp\\AbdoulStockManager \u002B DB\\RegisterWindows.xaml.cs",
+              "RelativeToolTip": "RegisterWindows.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEIAAABNAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-11T01:30:13.855Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "LoginView.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\Abdoul Wahab\\OneDrive\\Documents\\-Projets\\Csharp\\AbdoulStockManager \u002B DB\\View\\LoginView.xaml.cs",
+              "RelativeDocumentMoniker": "View\\LoginView.xaml.cs",
+              "ToolTip": "C:\\Users\\Abdoul Wahab\\OneDrive\\Documents\\-Projets\\Csharp\\AbdoulStockManager \u002B DB\\View\\LoginView.xaml.cs",
+              "RelativeToolTip": "View\\LoginView.xaml.cs",
+              "ViewState": "AgIAADwAAAAAAAAAAAAYwBMAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-10T19:20:57.777Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "RegisterView.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\Abdoul Wahab\\OneDrive\\Documents\\-Projets\\Csharp\\AbdoulStockManager \u002B DB\\View\\RegisterView.xaml.cs",
+              "RelativeDocumentMoniker": "View\\RegisterView.xaml.cs",
+              "ToolTip": "C:\\Users\\Abdoul Wahab\\OneDrive\\Documents\\-Projets\\Csharp\\AbdoulStockManager \u002B DB\\View\\RegisterView.xaml.cs",
+              "RelativeToolTip": "View\\RegisterView.xaml.cs",
+              "ViewState": "AgIAAD8AAAAAAAAAAAAYwEYAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-11T02:04:04.665Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\Abdoul Wahab\\OneDrive\\Documents\\-Projets\\Csharp\\AbdoulStockManager \u002B DB\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "Data\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\Abdoul Wahab\\OneDrive\\Documents\\-Projets\\Csharp\\AbdoulStockManager \u002B DB\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "Data\\AppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-10T18:36:23.432Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\Abdoul Wahab\\OneDrive\\Documents\\-Projets\\Csharp\\AbdoulStockManager \u002B DB\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "MainWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\Abdoul Wahab\\OneDrive\\Documents\\-Projets\\Csharp\\AbdoulStockManager \u002B DB\\MainWindow.xaml.cs",
+              "RelativeToolTip": "MainWindow.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-10T00:15:23.925Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "LoginView.XAML",
+              "DocumentMoniker": "C:\\Users\\Abdoul Wahab\\OneDrive\\Documents\\-Projets\\Csharp\\AbdoulStockManager \u002B DB\\View\\LoginView.XAML",
+              "RelativeDocumentMoniker": "View\\LoginView.XAML",
+              "ToolTip": "C:\\Users\\Abdoul Wahab\\OneDrive\\Documents\\-Projets\\Csharp\\AbdoulStockManager \u002B DB\\View\\LoginView.XAML",
+              "RelativeToolTip": "View\\LoginView.XAML",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-11-10T19:01:04.221Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Utilisateur.cs",
+              "DocumentMoniker": "C:\\Users\\Abdoul Wahab\\OneDrive\\Documents\\-Projets\\Csharp\\AbdoulStockManager \u002B DB\\Model\\Utilisateur.cs",
+              "RelativeDocumentMoniker": "Model\\Utilisateur.cs",
+              "ToolTip": "C:\\Users\\Abdoul Wahab\\OneDrive\\Documents\\-Projets\\Csharp\\AbdoulStockManager \u002B DB\\Model\\Utilisateur.cs",
+              "RelativeToolTip": "Model\\Utilisateur.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-10T18:42:41.456Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Produit.cs",
+              "DocumentMoniker": "C:\\Users\\Abdoul Wahab\\OneDrive\\Documents\\-Projets\\Csharp\\AbdoulStockManager \u002B DB\\Model\\Produit.cs",
+              "RelativeDocumentMoniker": "Model\\Produit.cs",
+              "ToolTip": "C:\\Users\\Abdoul Wahab\\OneDrive\\Documents\\-Projets\\Csharp\\AbdoulStockManager \u002B DB\\Model\\Produit.cs",
+              "RelativeToolTip": "Model\\Produit.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-10T18:43:14.116Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "RegisterWindows.xaml",
+              "DocumentMoniker": "C:\\Users\\Abdoul Wahab\\OneDrive\\Documents\\-Projets\\Csharp\\AbdoulStockManager \u002B DB\\RegisterWindows.xaml",
+              "RelativeDocumentMoniker": "RegisterWindows.xaml",
+              "ToolTip": "C:\\Users\\Abdoul Wahab\\OneDrive\\Documents\\-Projets\\Csharp\\AbdoulStockManager \u002B DB\\RegisterWindows.xaml",
+              "RelativeToolTip": "RegisterWindows.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-11-11T01:29:27.89Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\Abdoul Wahab\\OneDrive\\Documents\\-Projets\\Csharp\\AbdoulStockManager \u002B DB\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "MainWindow.xaml",
+              "ToolTip": "C:\\Users\\Abdoul Wahab\\OneDrive\\Documents\\-Projets\\Csharp\\AbdoulStockManager \u002B DB\\MainWindow.xaml",
+              "RelativeToolTip": "MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-11-10T00:15:27.22Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "AssemblyInfo.cs",
+              "DocumentMoniker": "C:\\Users\\Abdoul Wahab\\OneDrive\\Documents\\-Projets\\Csharp\\AbdoulStockManager \u002B DB\\AssemblyInfo.cs",
+              "RelativeDocumentMoniker": "AssemblyInfo.cs",
+              "ToolTip": "C:\\Users\\Abdoul Wahab\\OneDrive\\Documents\\-Projets\\Csharp\\AbdoulStockManager \u002B DB\\AssemblyInfo.cs",
+              "RelativeToolTip": "AssemblyInfo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-10T19:48:11.062Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "App.xaml",
+              "DocumentMoniker": "C:\\Users\\Abdoul Wahab\\OneDrive\\Documents\\-Projets\\Csharp\\AbdoulStockManager \u002B DB\\App.xaml",
+              "RelativeDocumentMoniker": "App.xaml",
+              "ToolTip": "C:\\Users\\Abdoul Wahab\\OneDrive\\Documents\\-Projets\\Csharp\\AbdoulStockManager \u002B DB\\App.xaml",
+              "RelativeToolTip": "App.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-11-10T19:48:12.562Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "MainView.xaml",
+              "DocumentMoniker": "C:\\Users\\Abdoul Wahab\\OneDrive\\Documents\\-Projets\\Csharp\\AbdoulStockManager \u002B DB\\View\\MainView.xaml",
+              "RelativeDocumentMoniker": "View\\MainView.xaml",
+              "ToolTip": "C:\\Users\\Abdoul Wahab\\OneDrive\\Documents\\-Projets\\Csharp\\AbdoulStockManager \u002B DB\\View\\MainView.xaml",
+              "RelativeToolTip": "View\\MainView.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-11-10T19:26:52.265Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "MainView.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\Abdoul Wahab\\OneDrive\\Documents\\-Projets\\Csharp\\AbdoulStockManager \u002B DB\\View\\MainView.xaml.cs",
+              "RelativeDocumentMoniker": "View\\MainView.xaml.cs",
+              "ToolTip": "C:\\Users\\Abdoul Wahab\\OneDrive\\Documents\\-Projets\\Csharp\\AbdoulStockManager \u002B DB\\View\\MainView.xaml.cs",
+              "RelativeToolTip": "View\\MainView.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-10T19:28:43.901Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "AjouterProduitView.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\Abdoul Wahab\\OneDrive\\Documents\\-Projets\\Csharp\\AbdoulStockManager \u002B DB\\View\\Produits\\AjouterProduitView.xaml.cs",
+              "RelativeDocumentMoniker": "View\\Produits\\AjouterProduitView.xaml.cs",
+              "ToolTip": "C:\\Users\\Abdoul Wahab\\OneDrive\\Documents\\-Projets\\Csharp\\AbdoulStockManager \u002B DB\\View\\Produits\\AjouterProduitView.xaml.cs",
+              "RelativeToolTip": "View\\Produits\\AjouterProduitView.xaml.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAuwDwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-10T19:35:13.893Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "AjouterProduitView.xaml",
+              "DocumentMoniker": "C:\\Users\\Abdoul Wahab\\OneDrive\\Documents\\-Projets\\Csharp\\AbdoulStockManager \u002B DB\\View\\Produits\\AjouterProduitView.xaml",
+              "RelativeDocumentMoniker": "View\\Produits\\AjouterProduitView.xaml",
+              "ToolTip": "C:\\Users\\Abdoul Wahab\\OneDrive\\Documents\\-Projets\\Csharp\\AbdoulStockManager \u002B DB\\View\\Produits\\AjouterProduitView.xaml",
+              "RelativeToolTip": "View\\Produits\\AjouterProduitView.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-11-10T19:34:59.885Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "20251111033304_AjoutMail.cs",
+              "DocumentMoniker": "C:\\Users\\Abdoul Wahab\\OneDrive\\Documents\\-Projets\\Csharp\\AbdoulStockManager \u002B DB\\Migrations\\20251111033304_AjoutMail.cs",
+              "RelativeDocumentMoniker": "Migrations\\20251111033304_AjoutMail.cs",
+              "ToolTip": "C:\\Users\\Abdoul Wahab\\OneDrive\\Documents\\-Projets\\Csharp\\AbdoulStockManager \u002B DB\\Migrations\\20251111033304_AjoutMail.cs",
+              "RelativeToolTip": "Migrations\\20251111033304_AjoutMail.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-11T03:33:04.975Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "20251111033731_AjoutNomComplet.cs",
+              "DocumentMoniker": "C:\\Users\\Abdoul Wahab\\OneDrive\\Documents\\-Projets\\Csharp\\AbdoulStockManager \u002B DB\\Migrations\\20251111033731_AjoutNomComplet.cs",
+              "RelativeDocumentMoniker": "Migrations\\20251111033731_AjoutNomComplet.cs",
+              "ToolTip": "C:\\Users\\Abdoul Wahab\\OneDrive\\Documents\\-Projets\\Csharp\\AbdoulStockManager \u002B DB\\Migrations\\20251111033731_AjoutNomComplet.cs",
+              "RelativeToolTip": "Migrations\\20251111033731_AjoutNomComplet.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-11T03:37:31.121Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "ModifierProduitView.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\Abdoul Wahab\\OneDrive\\Documents\\-Projets\\Csharp\\AbdoulStockManager \u002B DB\\View\\Produits\\ModifierProduitView.xaml.cs",
+              "RelativeDocumentMoniker": "View\\Produits\\ModifierProduitView.xaml.cs",
+              "ToolTip": "C:\\Users\\Abdoul Wahab\\OneDrive\\Documents\\-Projets\\Csharp\\AbdoulStockManager \u002B DB\\View\\Produits\\ModifierProduitView.xaml.cs",
+              "RelativeToolTip": "View\\Produits\\ModifierProduitView.xaml.cs",
+              "ViewState": "AgIAABkAAAAAAAAAAAAuwFkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-10T23:05:45.722Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "SupprimerProduitView.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\Abdoul Wahab\\OneDrive\\Documents\\-Projets\\Csharp\\AbdoulStockManager \u002B DB\\View\\Produits\\SupprimerProduitView.xaml.cs",
+              "RelativeDocumentMoniker": "View\\Produits\\SupprimerProduitView.xaml.cs",
+              "ToolTip": "C:\\Users\\Abdoul Wahab\\OneDrive\\Documents\\-Projets\\Csharp\\AbdoulStockManager \u002B DB\\View\\Produits\\SupprimerProduitView.xaml.cs",
+              "RelativeToolTip": "View\\Produits\\SupprimerProduitView.xaml.cs",
+              "ViewState": "AgIAACUAAAAAAAAAAAAuwD8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-10T23:07:48.973Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "SupprimerProduitView.xaml",
+              "DocumentMoniker": "C:\\Users\\Abdoul Wahab\\OneDrive\\Documents\\-Projets\\Csharp\\AbdoulStockManager \u002B DB\\View\\Produits\\SupprimerProduitView.xaml",
+              "RelativeDocumentMoniker": "View\\Produits\\SupprimerProduitView.xaml",
+              "ToolTip": "C:\\Users\\Abdoul Wahab\\OneDrive\\Documents\\-Projets\\Csharp\\AbdoulStockManager \u002B DB\\View\\Produits\\SupprimerProduitView.xaml",
+              "RelativeToolTip": "View\\Produits\\SupprimerProduitView.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-11-10T23:07:31.024Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "RechercherProduitView.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\Abdoul Wahab\\OneDrive\\Documents\\-Projets\\Csharp\\AbdoulStockManager \u002B DB\\View\\Produits\\RechercherProduitView.xaml.cs",
+              "RelativeDocumentMoniker": "View\\Produits\\RechercherProduitView.xaml.cs",
+              "ToolTip": "C:\\Users\\Abdoul Wahab\\OneDrive\\Documents\\-Projets\\Csharp\\AbdoulStockManager \u002B DB\\View\\Produits\\RechercherProduitView.xaml.cs",
+              "RelativeToolTip": "View\\Produits\\RechercherProduitView.xaml.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAuwDkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-10T23:08:44.563Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "RechercherProduitView.xaml",
+              "DocumentMoniker": "C:\\Users\\Abdoul Wahab\\OneDrive\\Documents\\-Projets\\Csharp\\AbdoulStockManager \u002B DB\\View\\Produits\\RechercherProduitView.xaml",
+              "RelativeDocumentMoniker": "View\\Produits\\RechercherProduitView.xaml",
+              "ToolTip": "C:\\Users\\Abdoul Wahab\\OneDrive\\Documents\\-Projets\\Csharp\\AbdoulStockManager \u002B DB\\View\\Produits\\RechercherProduitView.xaml",
+              "RelativeToolTip": "View\\Produits\\RechercherProduitView.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-11-10T23:08:24.106Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "ModifierProduitView.xaml",
+              "DocumentMoniker": "C:\\Users\\Abdoul Wahab\\OneDrive\\Documents\\-Projets\\Csharp\\AbdoulStockManager \u002B DB\\View\\Produits\\ModifierProduitView.xaml",
+              "RelativeDocumentMoniker": "View\\Produits\\ModifierProduitView.xaml",
+              "ToolTip": "C:\\Users\\Abdoul Wahab\\OneDrive\\Documents\\-Projets\\Csharp\\AbdoulStockManager \u002B DB\\View\\Produits\\ModifierProduitView.xaml",
+              "RelativeToolTip": "View\\Produits\\ModifierProduitView.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-11-10T23:04:29.817Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "ListeProduitsView.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\Abdoul Wahab\\OneDrive\\Documents\\-Projets\\Csharp\\AbdoulStockManager \u002B DB\\View\\Produits\\ListeProduitsView.xaml.cs",
+              "RelativeDocumentMoniker": "View\\Produits\\ListeProduitsView.xaml.cs",
+              "ToolTip": "C:\\Users\\Abdoul Wahab\\OneDrive\\Documents\\-Projets\\Csharp\\AbdoulStockManager \u002B DB\\View\\Produits\\ListeProduitsView.xaml.cs",
+              "RelativeToolTip": "View\\Produits\\ListeProduitsView.xaml.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAawBoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-10T19:34:17.699Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "ListeProduitsView.xaml",
+              "DocumentMoniker": "C:\\Users\\Abdoul Wahab\\OneDrive\\Documents\\-Projets\\Csharp\\AbdoulStockManager \u002B DB\\View\\Produits\\ListeProduitsView.xaml",
+              "RelativeDocumentMoniker": "View\\Produits\\ListeProduitsView.xaml",
+              "ToolTip": "C:\\Users\\Abdoul Wahab\\OneDrive\\Documents\\-Projets\\Csharp\\AbdoulStockManager \u002B DB\\View\\Produits\\ListeProduitsView.xaml",
+              "RelativeToolTip": "View\\Produits\\ListeProduitsView.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-11-10T19:33:52.556Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "Abdoul_Ibrahima_Josue_UA2.csproj",
+              "DocumentMoniker": "C:\\Users\\Abdoul Wahab\\OneDrive\\Documents\\-Projets\\Csharp\\AbdoulStockManager \u002B DB\\Abdoul_Ibrahima_Josue_UA2.csproj",
+              "RelativeDocumentMoniker": "Abdoul_Ibrahima_Josue_UA2.csproj",
+              "ToolTip": "C:\\Users\\Abdoul Wahab\\OneDrive\\Documents\\-Projets\\Csharp\\AbdoulStockManager \u002B DB\\Abdoul_Ibrahima_Josue_UA2.csproj",
+              "RelativeToolTip": "Abdoul_Ibrahima_Josue_UA2.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-11-10T00:33:55.028Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "20251110221705_intitialmigration.cs",
+              "DocumentMoniker": "C:\\Users\\Abdoul Wahab\\OneDrive\\Documents\\-Projets\\Csharp\\AbdoulStockManager \u002B DB\\Migrations\\20251110221705_intitialmigration.cs",
+              "RelativeDocumentMoniker": "Migrations\\20251110221705_intitialmigration.cs",
+              "ToolTip": "C:\\Users\\Abdoul Wahab\\OneDrive\\Documents\\-Projets\\Csharp\\AbdoulStockManager \u002B DB\\Migrations\\20251110221705_intitialmigration.cs",
+              "RelativeToolTip": "Migrations\\20251110221705_intitialmigration.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAQwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-10T22:17:05.794Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
